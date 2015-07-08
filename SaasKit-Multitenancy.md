@@ -14,8 +14,8 @@ The framework specific packages pull in the OWIN hosting adaptors necessary for 
 
 `PM> Install-Package SaasKit.Multitenancy.WebApi -Pre`
 
-#### Core package
-
-*Suitable for any other OWIN compatible framework*
+#### Core
 
 `PM> Install-Package SaasKit.Multitenancy -Pre`
+
+*Suitable for any other OWIN compatible framework*
