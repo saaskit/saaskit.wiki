@@ -21,3 +21,7 @@ The framework specific packages pull in the OWIN hosting adaptors necessary for 
 `PM> Install-Package SaasKit.Multitenancy -Pre`
 
 *Suitable for any other OWIN compatible framework*
+
+### Contributing
+
+See the [dev](https://github.com/saaskit/saaskit/tree/dev) branch for the latest code.
