@@ -6,15 +6,16 @@ You can install the  SaasKit Multitenancy packages from [Nuget](https://www.nuge
 
 The framework specific packages pull in the OWIN hosting adaptors necessary for the SaasKit Multitenancy components to work.
 
-For ASP.NET MVC:
+#### ASP.NET MVC
 
 `PM> Install-Package SaasKit.Multitenancy.Mvc -Pre`
 
-For ASP.NET Web API
+#### ASP.NET Web API
 
 `PM> Install-Package SaasKit.Multitenancy.WebApi -Pre`
 
-For the Core package (suitable for any other OWIN compatible framework)
+#### Core package
+
+*Suitable for any other OWIN compatible framework*
 
 `PM> Install-Package SaasKit.Multitenancy -Pre`
-
