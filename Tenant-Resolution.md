@@ -68,7 +68,7 @@ Use `app.UseMultitenancy` to add the SaasKit Multitenancy middleware:
 
 ### Get the Current Tenant
 
-To get the current tenant you just need access to the current OWIN environment.
+#### OWIN Environment
 
 ```
 // Get the tenant context
@@ -78,7 +78,9 @@ TenantContext<AppTenant> tenantContext = environment.GetTenantContext<AppTenant>
 AppTenant tenant = environment.GetTenant<AppTenant>();
 ```
 
-In ASP.NET MVC you can get the tenant context/instance from the current Http Context (`HttpContextBase`) or Request (`HttpRequestBase`):
+#### ASP.NET MVC
+
+Get the tenant context/instance from the current Http Context (`HttpContextBase`) or Request (`HttpRequestBase`):
 
 ```
 // Get the tenant context
@@ -88,7 +90,9 @@ TenantContext<AppTenant> tenantContext = httpContext.GetTenantContext<AppTenant>
 AppTenant tenant = httpContext.GetTenant<AppTenant>();
 ```
 
-In ASP.NET Web API you can get the tenant context/instance from the current Http Request (`HttpRequestMessage`):
+#### ASP.NET Web API
+
+Get the tenant context/instance from the current Http Request (`HttpRequestMessage`):
 
 ```
 // Get the tenant context
