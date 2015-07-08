@@ -1,4 +1,6 @@
-SaasKit Multitenancy provides a number of components and middleware that can be used to provide multi-tenant capabilities to an ASP.NET application.
+SaasKit Multitenancy provides various components and middleware that can be used to provide multi-tenant capabilities to your ASP.NET applications.
+
+It has been designed to work alongside existing ASP.NET frameworks and is extremely lightweight. Almost all functionality is "opt-in".
 
 ### Installation
 
