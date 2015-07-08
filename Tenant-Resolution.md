@@ -78,7 +78,7 @@ TenantContext<AppTenant> tenantContext = environment.GetTenantContext<AppTenant>
 AppTenant tenant = environment.GetTenant<AppTenant>();
 ```
 
-In **ASP.NET MVC** you can get the tenant context/instance from the current Http Context (`HttpContextBase`) or Request (`HttpRequestBase`):
+In ASP.NET MVC you can get the tenant context/instance from the current Http Context (`HttpContextBase`) or Request (`HttpRequestBase`):
 
 ```
 // Get the tenant context
@@ -88,7 +88,7 @@ TenantContext<AppTenant> tenantContext = httpContext.GetTenantContext<AppTenant>
 AppTenant tenant = httpContext.GetTenant<AppTenant>();
 ```
 
-In **ASP.NET Web API** you can get the tenant context/instance from the current Http Request (`HttpRequestMessage`):
+In ASP.NET Web API you can get the tenant context/instance from the current Http Request (`HttpRequestMessage`):
 
 ```
 // Get the tenant context
