@@ -1,4 +1,4 @@
 1. **Multitenancy**
-  - [[SaasKit-Multitenancy|Introduction]]
+  - [[Introduction|saaskit-multitenancy]]
   - [[Tenant Resolution]]
   - [[Caching Tenant Instances]]
