@@ -23,7 +23,7 @@ This is perhaps the easiest option, just have your resolver return a default ins
         }
     }
 
-### Using the Tenant Not Found middleware
+### Redirecting to another site/application
 
 Alternatively you may wish to redirect the visitor somewhere else if a Tenant could not be resolved, such as a specific landing page on your marketing site.
 
