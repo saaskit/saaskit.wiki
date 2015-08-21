@@ -3,3 +3,4 @@
   - [[Getting Started]]
   - [[Samples]]
   - [[Handling unresolved tenants]]
+  - [[Caching Resolver]]
