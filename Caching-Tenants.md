@@ -11,7 +11,7 @@ The `CachedTenantResolver` is a *decorating* resolver that wraps your [[tenant r
 1. A function that returns the identifier(s) that should be used as keys to cache the tenant context and match against the request.
 2. A function that returns the information in the request that should be used as the cache lookup value.
 
-Support we have the following class to represent our tenant:
+Suppose we have the following class to represent our tenant:
 
     public class AppTenant
     {
