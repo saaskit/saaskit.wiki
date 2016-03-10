@@ -10,15 +10,15 @@ The framework specific packages pull in the OWIN hosting adaptors necessary for 
 
 #### ASP.NET MVC
 
-`PM> Install-Package SaasKit.Multitenancy.Mvc -Pre`
+`PM> Install-Package SaasKit.Multitenancy.Mvc -Version 0.0.2-pre`
 
 #### ASP.NET Web API
 
-`PM> Install-Package SaasKit.Multitenancy.WebApi -Pre`
+`PM> Install-Package SaasKit.Multitenancy.WebApi -Version 0.0.2-pre`
 
 #### Core
 
-`PM> Install-Package SaasKit.Multitenancy -Pre`
+`PM> Install-Package SaasKit.Multitenancy -Version 0.0.2-pre`
 
 *Suitable for any other OWIN compatible framework*
 
