@@ -1,4 +1,4 @@
-> > ****Please note, this information is out of date for the current release of SaasKit.Multitenancy, and contains instructions relevant to the older versions that supported ASP.NET MVC 5 and Web API 2. For the current version, which only supports ASP.NET Core, please refer to the [source samples](https://github.com/saaskit/saaskit/tree/master/samples) and to [the blog](http://benfoster.io/blog/tagged/saaskit).****
+> > ***Please note, this information is out of date for the current release of SaasKit.Multitenancy, and contains instructions relevant to the older versions that supported ASP.NET MVC 5 and Web API 2. For the current version, which only supports ASP.NET Core, please refer to the [source samples](https://github.com/saaskit/saaskit/tree/master/samples) and to [the blog](http://benfoster.io/blog/tagged/saaskit).***
 
 The core functionality provided by SaasKit Multitenancy is Tenant Resolution. The tenant resolution middleware identifies the current tenant using a *tenant resolver* and adds it to the OWIN environment so that it is available to other middleware or application frameworks.
 
